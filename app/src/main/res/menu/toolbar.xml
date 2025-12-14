@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/sms"
+        android:title="Wyślij sms z koordynatami"/>
+    <item
+        android:id="@+id/zapisz_kordy"
+        android:title="Zapisz koordynaty mapy"/>
+    <item
+        android:id="@+id/udostepnij_wynik"
+        android:title="Udostępnij wynik"/>
+    <item
+        android:id="@+id/weather"
+        android:title="Sprawdz pogodę"/>
+</menu>
